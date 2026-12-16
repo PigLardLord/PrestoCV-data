@@ -1,0 +1,12 @@
+{
+  "market": "en-IE",
+  "list": "SOLAS",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "id": "solas:safe-pass",
+      "title": "Safe Pass",
+      "url": "https://www.solas.ie/construction-lp/safe-pass/"
+    }
+  ]
+}

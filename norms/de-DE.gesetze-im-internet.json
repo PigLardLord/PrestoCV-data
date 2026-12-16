@@ -1,0 +1,42 @@
+{
+  "market": "de-DE",
+  "list": "gesetze-im-internet.de",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "id": "betrsichv_2015",
+      "title": "Verordnung über Sicherheit und Gesundheitsschutz bei der Verwendung von Arbeitsmitteln",
+      "url": "https://www.gesetze-im-internet.de/betrsichv_2015/"
+    },
+    {
+      "id": "arbschg",
+      "title": "Gesetz über die Durchführung von Maßnahmen des Arbeitsschutzes zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Beschäftigten bei der Arbeit",
+      "url": "https://www.gesetze-im-internet.de/arbschg/"
+    },
+    {
+      "id": "prodsg_2021",
+      "title": "Gesetz über die Bereitstellung von Produkten auf dem Markt",
+      "url": "https://www.gesetze-im-internet.de/prodsg_2021/"
+    },
+    {
+      "id": "gsgv_9",
+      "title": "Neunte Verordnung zum Produktsicherheitsgesetz",
+      "url": "https://www.gesetze-im-internet.de/gsgv_9/"
+    },
+    {
+      "id": "ifsg",
+      "title": "Gesetz zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen (Infektionsschutzgesetz - IfSG)",
+      "url": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+    },
+    {
+      "id": "lmhv_2007",
+      "title": "Verordnung über Anforderungen an die Hygiene beim Herstellen, Behandeln und Inverkehrbringen von Lebensmitteln",
+      "url": "https://www.gesetze-im-internet.de/lmhv_2007/__4.html"
+    },
+    {
+      "id": "bdsg_2018",
+      "title": "Bundesdatenschutzgesetz",
+      "url": "https://www.gesetze-im-internet.de/bdsg_2018/"
+    }
+  ]
+}

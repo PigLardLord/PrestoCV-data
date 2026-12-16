@@ -1,0 +1,47 @@
+{
+  "market": "es-ES",
+  "list": "BOE",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "id": "BOE-A-2001-11881",
+      "title": "Real Decreto 614/2001, de 8 de junio, sobre disposiciones mínimas para la protección de la salud y seguridad de los trabajadores frente al riesgo eléctrico.",
+      "url": "https://www.boe.es/eli/es/rd/2001/06/08/614"
+    },
+    {
+      "id": "BOE-A-2002-18099",
+      "title": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+    },
+    {
+      "id": "BOE-A-1997-17824",
+      "title": "Real Decreto 1215/1997, de 18 de julio, por el que se establecen las disposiciones mínimas de seguridad y salud para la utilización por los trabajadores de los equipos de trabajo.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17824"
+    },
+    {
+      "id": "BOE-A-1995-24292",
+      "title": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+    },
+    {
+      "id": "BOE-A-1997-1853",
+      "title": "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853"
+    },
+    {
+      "id": "BOE-A-2022-21681",
+      "title": "Real Decreto 1021/2022, de 13 de diciembre, por el que se regulan determinados requisitos en materia de higiene de la producción y comercialización de los productos alimenticios en establecimientos de comercio al por menor.",
+      "url": "https://www.boe.es/eli/es/rd/2022/12/13/1021"
+    },
+    {
+      "id": "BOE-A-2001-8436",
+      "title": "Real Decreto 374/2001",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-8436"
+    },
+    {
+      "id": "BOE-A-2018-16673",
+      "title": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "market": "fr-FR",
+  "list": "DRAAF (Ministere de l'agriculture)",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "id": "draaf-paca-a4619",
+      "title": "Formation à l'hygiène alimentaire en restauration commerciale (DRAAF Provence-Alpes-Côte d'Azur)",
+      "url": "https://draaf.paca.agriculture.gouv.fr/formation-a-l-hygiene-alimentaire-en-restauration-commerciale-a4619.html"
+    },
+    {
+      "id": "draaf-pdl-a2052",
+      "title": "Formation à l'hygiène alimentaire en restauration commerciale: un nouveau décret (DRAAF Pays de la Loire)",
+      "url": "https://draaf.pays-de-la-loire.agriculture.gouv.fr/formation-a-l-hygiene-alimentaire-en-restauration-commerciale-un-nouveau-decret-a2052.html"
+    }
+  ]
+}

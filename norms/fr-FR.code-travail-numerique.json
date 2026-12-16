@@ -1,0 +1,27 @@
+{
+  "market": "fr-FR",
+  "list": "Code du travail numerique (code.travail.gouv.fr)",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "id": "LEGITEXT000006072050 R4544-9",
+      "title": "Code du travail, article R4544-9",
+      "url": "https://code.travail.gouv.fr/code-du-travail/r4544-9"
+    },
+    {
+      "id": "LEGITEXT000006072050 L4121-1",
+      "title": "Code du travail, article L4121-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l4121-1"
+    },
+    {
+      "id": "LEGITEXT000006072050 R4141-1",
+      "title": "Code du travail, article R4141-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/r4141-1"
+    },
+    {
+      "id": "LEGITEXT000006072050 R4323-1",
+      "title": "Code du travail, article R4323-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/r4323-1"
+    }
+  ]
+}
