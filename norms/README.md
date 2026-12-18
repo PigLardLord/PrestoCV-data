@@ -2,7 +2,7 @@
 
 One file per market and official source, read on the date in the file. A prepared CV of a trade may name a law, a regulation or a training that a law makes mandatory only when it is an entry of one of these lists.
 
-Each file holds the market, the list's name, the date it was read and, for each entry, the official identifier, the official title and the address of its official page. The text of a law is never copied.
+Each file holds the market, the list's name, the date it was read and, for each entry, the official identifier, the official title in the market's language, the address of its official page in that language and, where it is given, the short citation a CV shows (`name`, such as "D.Lgs. 81/2008"). A CV can name only an entry that has a short citation. The text of a law is never copied.
 
 These lists hold only the entries the pilot trades use (maintenance technician, cook, administrative clerk). They grow with each trade.
 
@@ -16,12 +16,15 @@ These lists hold only the entries the pilot trades use (maintenance technician, 
   "entries": [
     { "id": "urn:nir:stato:decreto.legislativo:2008-04-09;81",
       "title": "DECRETO LEGISLATIVO 9 aprile 2008, n. 81",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81" }
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81",
+      "name": "D.Lgs. 81/2008" }
   ]
 }
 ```
 
-The PrestoCV tool `trade-cv check --norms` refuses a list with an address that is not https, an id repeated inside the list, an empty title or a date that is not a real day.
+The PrestoCV tool `trade-cv check --norms` refuses a list with an address that is not https, an id repeated inside the list, an empty title, a blank short citation or a date that is not a real day.
+
+The it-IT EUR-Lex titles are the Italian titles of the Publications Office's Cellar notices (`http://publications.europa.eu/resource/celex/<CELEX>` asked in Italian), read on 2026-12-18.
 
 ## Sources
 

@@ -1,27 +1,31 @@
 {
   "market": "it-IT",
   "list": "Normattiva",
-  "date": "2026-12-02",
+  "date": "2026-12-18",
   "entries": [
     {
       "id": "urn:nir:stato:decreto.legislativo:2008-04-09;81",
       "title": "DECRETO LEGISLATIVO 9 aprile 2008, n. 81",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81"
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81",
+      "name": "D.Lgs. 81/2008"
     },
     {
       "id": "urn:nir:ministero.sviluppo.economico:decreto:2008-01-22;37",
       "title": "DECRETO 22 gennaio 2008, n. 37",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:ministero.sviluppo.economico:decreto:2008-01-22;37"
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:ministero.sviluppo.economico:decreto:2008-01-22;37",
+      "name": "D.M. 37/2008"
     },
     {
       "id": "urn:nir:stato:decreto.legislativo:2007-11-06;193",
       "title": "DECRETO LEGISLATIVO 6 novembre 2007, n. 193",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-06;193"
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-06;193",
+      "name": "D.Lgs. 193/2007"
     },
     {
       "id": "urn:nir:stato:decreto.legislativo:2003-06-30;196",
       "title": "DECRETO LEGISLATIVO 30 giugno 2003, n. 196: Codice in materia di protezione dei dati personali",
-      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196"
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196",
+      "name": "D.Lgs. 196/2003"
     }
   ]
 }
