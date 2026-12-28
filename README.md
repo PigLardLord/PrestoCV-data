@@ -1,13 +1,13 @@
 # PrestoCV data
 
-Open data used by [PrestoCV](https://github.com/PigLardLord/PrestoCV), a CV maker for iPhone and iPad: the lists of laws and mandatory trainings a trade's CV may name, and the prepared CVs of each trade that the app fills with the facts a person gives.
+Open data used by [PrestoCV](https://github.com/PigLardLord/PrestoCV), a CV maker for iPhone and iPad: the lists of laws and mandatory trainings a trade's CV may name, and the phrase bank: the ready lines of each trade that a person may tick into their CV and edit.
 
-Nothing here is about a real person. A prepared CV holds no facts of its own: every name, date, employer and place comes from the person who uses the app.
+Nothing here is about a real person. A line of the bank holds no employer, name, date, certificate or licence: those come only from the person who uses the app.
 
 ## Contents
 
 - `norms/`: for each market (it-IT, de-DE, en-GB, en-IE, es-ES, fr-FR, pt-PT), dated lists of the laws, regulations and legally required trainings that the prepared CVs may cite. Each entry holds an identifier, the official title, the official page and the date it was read; never the text of a law.
-- `trades/`: the prepared CVs of each trade and market, with the origin of each line. Added once they pass their checks and the maintainer's reading.
+- `bank/`: the phrase bank, one file per market and part, `<market>.<part>.json`. The `curated` part holds lines written for the bank; the `open` part, still to come, will hold the lines of the open sources below. A trade has its names, its ESCO occupations, the legal qualifications the app may ask about and the ids of its lines, the most common first; a line has its section (`profile`, `duty`, `skill`), one to three wordings and its source (`prestocv` when written for the bank). `{years|anno|anni}` is the place of the person's own number of years. The curated lines were drafted with a language model and checked by the project.
 
 The code that writes and checks these files is in the PrestoCV repository (`TradeCVs/`, `Tools/TradeCVTool/`).
 
