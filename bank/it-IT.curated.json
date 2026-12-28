@@ -889,7 +889,7 @@
     "driving-licence",
     "hybrid-electric",
     "pes-pav",
-    "f-gas",
+    "f-gas-vehicles",
     "inspector",
     "technical-manager"
    ],
@@ -1177,6 +1177,7 @@
   "driving-licence": "Patente di guida",
   "earthmoving": "Patentino macchine movimento terra",
   "f-gas": "Certificazione gas fluorurati",
+  "f-gas-vehicles": "Attestato FGAS per climatizzatori dei veicoli",
   "family-assistant-qualification": "Attestato regionale di assistente familiare",
   "forklift": "Patentino del muletto (carrelli elevatori)",
   "haccp": "Attestato HACCP",
